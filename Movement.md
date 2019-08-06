@@ -1,6 +1,7 @@
 Here is the current movement code, most likely gonna change
 
-`public float panSpeed = 10f;
+`
+public float panSpeed = 10f;
     public float panBoarderThickness = 10f;
     public Vector2 panLimit;
     public float scrollSpeed = 20f;
